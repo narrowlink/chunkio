@@ -2,7 +2,7 @@
 authors = ['Narrowlink <opensource@narrowlink.com>']
 description = "A chunked stream protocol that allows for sending and receiving chunks of data asynchronously over an I/O system."
 name = "chunkio"
-version = "0.0.1"
+version = "0.0.2"
 edition = "2021"
 license = "Apache-2.0"
 repository = 'https://github.com/narrowlink/chunkio'
